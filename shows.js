@@ -48,6 +48,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2026-12-01T19:30:00-05:00",
     end: "2026-12-01T23:00:00-05:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -87,6 +88,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2026-12-15T19:30:00-05:00",
     end: "2026-12-15T23:00:00-05:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -123,6 +125,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2026-12-29T19:30:00-05:00",
     end: "2026-12-29T23:00:00-05:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -163,6 +166,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-01-12T19:30:00-05:00",
     end: "2027-01-12T23:00:00-05:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -216,6 +220,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-01-26T19:30:00-05:00",
     end: "2027-01-26T23:00:00-05:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -275,6 +280,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-02-09T19:30:00-05:00",
     end: "2027-02-09T23:00:00-05:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -284,6 +290,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-02-23T19:30:00-05:00",
     end: "2027-02-23T23:00:00-05:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -293,6 +300,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-03-09T19:30:00-05:00",
     end: "2027-03-09T23:00:00-05:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -302,6 +310,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-03-23T19:30:00-04:00",
     end: "2027-03-23T23:00:00-04:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -311,6 +320,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-04-06T19:30:00-04:00",
     end: "2027-04-06T23:00:00-04:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -320,6 +330,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-04-20T19:30:00-04:00",
     end: "2027-04-20T23:00:00-04:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -329,6 +340,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-05-04T19:30:00-04:00",
     end: "2027-05-04T23:00:00-04:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -338,6 +350,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-05-18T19:30:00-04:00",
     end: "2027-05-18T23:00:00-04:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -347,6 +360,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-06-01T19:30:00-04:00",
     end: "2027-06-01T23:00:00-04:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -356,6 +370,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-06-15T19:30:00-04:00",
     end: "2027-06-15T23:00:00-04:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -365,6 +380,7 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2027-06-29T19:30:00-04:00",
     end: "2027-06-29T23:00:00-04:00",
+    note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   }
 ];
