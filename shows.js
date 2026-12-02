@@ -51,15 +51,15 @@ window.CFB_SHOWS = [
     poster: "assets/poster-tnmc.jpg"
   },
   {
-    title: "House of Musical Redemption",
+    title: "Christmas Jam",
     venue: "ANAF",
     addr: "765 Third St, Mississauga, ON",
     area: "Mississauga",
     start: "2026-12-06T13:00:00-05:00",
-    end: "2026-12-06T16:00:00-05:00",
+    end: "2026-12-06T16:30:00-05:00",
     tag: "Jam",
-    note: "First Sunday of the month · all jammers welcome",
-    poster: "assets/poster-anaf.jpg"
+    note: "House of Musical Redemption · with Mimico Bill · jammers' Christmas potluck, bring a dish",
+    poster: "assets/poster-2026-12-06.jpg"
   },
   {
     title: "Alexander Quail's Bad Santa",
@@ -144,6 +144,17 @@ window.CFB_SHOWS = [
     tag: "Jam",
     note: "First Sunday of the month · all jammers welcome",
     poster: "assets/poster-anaf.jpg"
+  },
+  {
+    title: "Live at The Ivy Bridge, Vol. 2",
+    venue: "The Ivy Bridge",
+    addr: "160 Main St, Brampton, ON",
+    area: "Brampton",
+    start: "2027-01-09T19:00:00-05:00",
+    end: "2027-01-09T23:00:00-05:00",
+    tag: "Back by demand",
+    note: "With Mimico Bill",
+    poster: "assets/poster-2027-01-09.jpg"
   },
   {
     title: "Tuesday Night Music Club",
