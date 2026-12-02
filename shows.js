@@ -267,5 +267,104 @@ window.CFB_SHOWS = [
     start: "2026-11-07T19:00:00-05:00",
     end: "2026-11-07T23:00:00-05:00",
     poster: "assets/poster.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-02-09T19:30:00-05:00",
+    end: "2027-02-09T23:00:00-05:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-02-23T19:30:00-05:00",
+    end: "2027-02-23T23:00:00-05:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-03-09T19:30:00-05:00",
+    end: "2027-03-09T23:00:00-05:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-03-23T19:30:00-04:00",
+    end: "2027-03-23T23:00:00-04:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-04-06T19:30:00-04:00",
+    end: "2027-04-06T23:00:00-04:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-04-20T19:30:00-04:00",
+    end: "2027-04-20T23:00:00-04:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-05-04T19:30:00-04:00",
+    end: "2027-05-04T23:00:00-04:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-05-18T19:30:00-04:00",
+    end: "2027-05-18T23:00:00-04:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-06-01T19:30:00-04:00",
+    end: "2027-06-01T23:00:00-04:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-06-15T19:30:00-04:00",
+    end: "2027-06-15T23:00:00-04:00",
+    poster: "assets/poster-tnmc.jpg"
+  },
+  {
+    title: "Tuesday Night Music Club",
+    venue: "Roc'n Doc's",
+    addr: "105 Lakeshore Rd E, Mississauga, ON",
+    area: "Port Credit",
+    start: "2027-06-29T19:30:00-04:00",
+    end: "2027-06-29T23:00:00-04:00",
+    poster: "assets/poster-tnmc.jpg"
   }
 ];
