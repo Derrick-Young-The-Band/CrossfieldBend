@@ -88,7 +88,8 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2026-12-15T19:30:00-05:00",
     end: "2026-12-15T23:00:00-05:00",
-    note: "Special guest every night · no cover · 19+",
+    tag: "Special guest",
+    note: "With special guest Sean Donley · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -97,6 +98,8 @@ window.CFB_SHOWS = [
     addr: "568 Kerr St, Oakville, ON",
     area: "Oakville",
     start: "2026-12-16T20:00:00-05:00",
+    tag: "Special guest appearance",
+    note: "Cover at the door",
     poster: "assets/poster-2026-12-16.jpg"
   },
   {
@@ -125,7 +128,8 @@ window.CFB_SHOWS = [
     area: "Port Credit",
     start: "2026-12-29T19:30:00-05:00",
     end: "2026-12-29T23:00:00-05:00",
-    note: "Special guest every night · no cover · 19+",
+    tag: "Special guest",
+    note: "With special guest Gord Cork of Taunted by Girls · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
   },
   {
@@ -149,14 +153,14 @@ window.CFB_SHOWS = [
     poster: "assets/poster-anaf.jpg"
   },
   {
-    title: "Live at The Ivy Bridge, Vol. 2",
+    title: "Live at the Ivy Bridge, Vol. 2",
     venue: "The Ivy Bridge",
     addr: "160 Main St, Brampton, ON",
     area: "Brampton",
     start: "2027-01-09T19:00:00-05:00",
     end: "2027-01-09T23:00:00-05:00",
     tag: "Back by demand",
-    note: "With Mimico Bill",
+    note: "Allison, Maurie, Kevin and Mimico Bill",
     poster: "assets/poster-2027-01-09.jpg"
   },
   {
