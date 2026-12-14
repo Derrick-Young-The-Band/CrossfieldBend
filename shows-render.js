@@ -114,12 +114,37 @@
     }
     var empty = document.getElementById('show-empty');
     if (empty) empty.style.display = up.length ? 'none' : '';
-    var recent = document.getElementById('show-recent'), p = past(now).slice(0, 4);
-    if (recent) {
-      recent.style.display = p.length ? '' : 'none';
-      recent.innerHTML = p.length ? '<span class="pl-label">Recent shows</span>' + p.map(function (s) { return esc(wd(s.s) + ' ' + md(s.s)) + ' · ' + esc(label(s)); }).join(' &nbsp;/&nbsp; ') : '';
-    }
+    renderPast(now);
     jsonld(now);
+  }
+
+  /* Past shows: poster cards, newest first. Shows the latest PAST_SHOWN, the rest behind "See all". */
+  var PAST_SHOWN = 8;
+  function pastShown() { return window.matchMedia && matchMedia('(max-width:760px)').matches ? 4 : PAST_SHOWN; }
+  function pastCard(s, now, i) {
+    var yr = part(s.s, { year: 'numeric' }), thisYr = part(now, { year: 'numeric' });
+    var when = wd(s.s) + ' · ' + md(s.s) + (yr !== thisYr ? ', ' + yr : '');
+    var pic = s.poster
+      ? '<img src="' + esc(s.poster) + '" width="52" height="65" loading="lazy" alt="">'
+      : '<div class="pph" aria-hidden="true">' + esc(part(s.s, { month: 'short' }).replace(/\./g, '')) + '<b>' + esc(part(s.s, { day: 'numeric' })) + '</b></div>';
+    return '<div class="pcard' + (i >= pastShown() ? ' hide' : '') + '">' + pic +
+      '<div class="pt"><div class="pd">' + esc(when) + '</div><div class="pv">' + esc(label(s)) + '</div>' +
+      '<div class="pa">' + esc(s.area || street(s)) + (s.guest ? ' · with ' + esc(s.guest) : '') + '</div></div></div>';
+  }
+  function renderPast(now) {
+    var wrap = document.getElementById('show-past'), list = document.getElementById('past-list'), more = document.getElementById('past-more');
+    if (!wrap || !list) return;
+    var p = past(now);
+    wrap.style.display = p.length ? '' : 'none';
+    list.innerHTML = p.map(function (s, i) { return pastCard(s, now, i); }).join('');
+    if (more) {
+      more.style.display = p.length > pastShown() ? '' : 'none';
+      more.textContent = 'See all ' + p.length + ' past shows';
+      more.onclick = function () {
+        [].forEach.call(list.querySelectorAll('.pcard.hide'), function (c) { c.classList.remove('hide'); });
+        more.style.display = 'none';
+      };
+    }
   }
 
   function renderEpk(now) {

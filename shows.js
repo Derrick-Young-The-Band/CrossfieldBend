@@ -2,7 +2,7 @@
   CROSSFIELD BEND: THE SHOW LIST
   ==============================
   This file is the only place show dates live. The home page (Next stop sign,
-  show rows, Recent shows, Google event data) and the press kit's
+  show rows, Past shows, Google event data) and the press kit's
   "Upcoming shows" list are all built from it.
 
   To add a show
@@ -25,9 +25,11 @@
     poster  Optional. A picture in the assets folder, e.g. "assets/poster.jpg".
     tag     Optional. A short label, e.g. "Jam".
     note    Optional. A second line under the address, e.g. "Roast beef dinner 5–7".
+    guest   Optional. The night's special guest, e.g. "Sean Donley".
+            Shown on the show's card once it moves to Past shows.
 
-  Order does not matter. A show hides itself as soon as its end time passes,
-  and the four most recent past shows appear in a small "Recent shows" line.
+  Order does not matter. A show moves itself to Past shows as soon as its end
+  time passes. Keep old shows in this file: they are the Past shows list.
   To remove a show, delete its block.
 */
 window.CFB_SHOWS = [
@@ -47,6 +49,7 @@ window.CFB_SHOWS = [
     addr: "105 Lakeshore Rd E, Mississauga, ON",
     area: "Port Credit",
     start: "2026-12-01T19:30:00-05:00",
+    guest: "Kat Lovett",
     end: "2026-12-01T23:00:00-05:00",
     note: "Special guest every night · no cover · 19+",
     poster: "assets/poster-tnmc.jpg"
@@ -87,6 +90,7 @@ window.CFB_SHOWS = [
     addr: "105 Lakeshore Rd E, Mississauga, ON",
     area: "Port Credit",
     start: "2026-12-15T19:30:00-05:00",
+    guest: "Sean Donley",
     end: "2026-12-15T23:00:00-05:00",
     tag: "Special guest",
     note: "With special guest Sean Donley · no cover · 19+",
@@ -127,6 +131,7 @@ window.CFB_SHOWS = [
     addr: "105 Lakeshore Rd E, Mississauga, ON",
     area: "Port Credit",
     start: "2026-12-29T19:30:00-05:00",
+    guest: "Gord Cork of Taunted by Girls",
     end: "2026-12-29T23:00:00-05:00",
     tag: "Special guest",
     note: "With special guest Gord Cork of Taunted by Girls · no cover · 19+",

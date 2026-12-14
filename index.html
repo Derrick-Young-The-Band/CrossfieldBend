@@ -136,6 +136,18 @@
   .creds{display:flex;gap:10px 14px;flex-wrap:wrap;margin-top:26px}
   .cred{background:var(--white);border:var(--edge);border-radius:999px;padding:7px 14px 5px;font-size:15px}
   .cred strong{font-weight:900}
+  .pastwrap{margin-top:34px}
+  .pastgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:8px}
+  .pcard{display:flex;gap:12px;align-items:center;background:var(--white);border:var(--edge);border-radius:12px;padding:10px 12px 10px 10px;box-shadow:3px 3px 0 var(--ink);min-width:0}
+  .pcard.hide{display:none}
+  .pcard img,.pcard .pph{flex:0 0 52px;width:52px;height:65px;border:2px solid var(--ink);border-radius:6px;object-fit:cover;display:block}
+  .pcard .pph{background:var(--sign);color:var(--white);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:11px;letter-spacing:.1em;line-height:1.1;text-transform:uppercase}
+  .pcard .pph b{font-size:22px;letter-spacing:0}
+  .pcard .pt{min-width:0}
+  .pcard .pd{font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:.08em;color:var(--mesa)}
+  .pcard .pv{font-family:'Alfa Slab One',Georgia,serif;font-size:15px;line-height:1.25}
+  .pcard .pa{color:var(--muted);font-size:13px;line-height:1.35}
+  #past-more{margin-top:16px}
   .played{margin-top:20px;color:var(--muted);font-size:15px;line-height:1.7}
   .played .pl-label{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--ink);font-weight:900;margin-bottom:4px}
   .members{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
@@ -197,7 +209,6 @@
   footer .socials a:hover{background:var(--plate);color:var(--ink);border-color:var(--ink)}
 
   .tagchip{display:inline-block;background:var(--plate);border:var(--edge);border-radius:6px;font-family:'Overpass',sans-serif;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px 0;margin-left:6px;vertical-align:2px}
-  #show-recent{margin-top:10px}
   .show .where .c.note{color:var(--ink);font-weight:600}
   .hsign .hnote{margin-top:4px;color:var(--sun);opacity:1}
   .btn.sm{padding:8px 14px 6px;font-size:12px;box-shadow:2px 2px 0 var(--ink)}
@@ -529,7 +540,11 @@
     <div id="show-list"></div>
     <p class="lead" id="show-empty" style="margin-top:18px;display:none">New dates are on the way.</p>
     <p class="lead" style="margin-top:18px">More dates coming. Join the list below and you will hear first.</p>
-    <p class="played" id="show-recent" style="display:none"></p>
+    <div class="pastwrap" id="show-past" style="display:none">
+      <h3 class="hwy" style="font-size:20px;color:var(--mesa);margin-bottom:6px">Past shows</h3>
+      <div class="pastgrid" id="past-list"></div>
+      <button type="button" class="btn ghost sm" id="past-more" style="display:none">See all past shows</button>
+    </div>
     <div class="regular">
       <div class="eyebrow plate">Regular nights</div>
       <p><b>House of Musical Redemption</b> · First Sunday of the month, afternoon jam at the ANAF, 765 Third St, Mississauga (Cawthra &amp; Lakeshore). All jammers welcome. Dates go up on <a href="https://www.facebook.com/crossfield.bend" target="_blank" rel="noopener">Facebook</a>.</p>
