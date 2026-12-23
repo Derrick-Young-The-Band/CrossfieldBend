@@ -121,7 +121,8 @@ window.CFB_SHOWS = [
     venue: "McLaughlin's Pub",
     addr: "136 Lakeshore Rd E, Mississauga, ON",
     area: "Port Credit",
-    start: "2026-12-26T14:00:00-05:00",
+    start: "2026-12-26T15:00:00-05:00",
+    end: "2026-12-26T19:00:00-05:00",
     note: "Formerly The Donegal Arms",
     poster: "assets/poster-2026-12-26.jpg"
   },
