@@ -121,8 +121,9 @@ window.CFB_SHOWS = [
     venue: "McLaughlin's Pub",
     addr: "136 Lakeshore Rd E, Mississauga, ON",
     area: "Port Credit",
-    start: "2026-12-26T14:00:00-05:00",
-    note: "Formerly The Donegal Arms",
+    start: "2026-12-26T15:00:00-05:00",
+    end: "2026-12-26T19:00:00-05:00",
+    note: "No cover · formerly The Donegal Arms",
     poster: "assets/poster-2026-12-26.jpg"
   },
   {
@@ -143,7 +144,7 @@ window.CFB_SHOWS = [
     addr: "136 Lakeshore Rd E, Mississauga, ON",
     area: "Port Credit",
     start: "2027-01-01T13:00:00-05:00",
-    note: "Formerly The Donegal Arms",
+    note: "Polar Bear Dip after party · formerly The Donegal Arms",
     poster: "assets/poster-2027-01-01.jpg"
   },
   {
